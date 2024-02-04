@@ -1,1 +1,1 @@
-Welcome to the Novel Engine wiki, with documentation and other things!
+Welcome to the Novel Engine wiki, home to the engine's documentation and related resources.
