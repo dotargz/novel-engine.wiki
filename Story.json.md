@@ -1,6 +1,6 @@
 The file is a JSON object that contains the story's structure. The engine reads the file and displays the story to the user.
 
-### Metadata Object
+## Metadata Object
 
 The metadata object contains axillary information about the story. This can include, but is not limited to, the title, author, and version of the story. It is currently not used by the engine directly, but it is recommended to include it for future compatibility.
 
@@ -14,7 +14,7 @@ The metadata object contains axillary information about the story. This can incl
 }
 ```
 
-### Story Object
+## Story Object
 
 The story object the meat of the story.json file. It contains every page and every option that the user could take along their journey. This README will go over how to define pages, options, and actions; but ***it may be easier to understand by looking the the `story.json` file in the repository.***
 
@@ -35,7 +35,7 @@ The story object the meat of the story.json file. It contains every page and eve
 }
 ```
 
-#### Pages
+### Pages
 
 To define a page, simply create a new key-value pair in the story object. The key is the name of the page, and the value is an object that contains the page's heading, text, and options.
 
@@ -53,7 +53,7 @@ To define a page, simply create a new key-value pair in the story object. The ke
 }
 ```
 
-#### Options
+### Options
 
 To define an option, simply create a new key-value pair in the options object. The key is the name of the option, and the value is an object that contains the option's text and action.
 
@@ -72,7 +72,7 @@ To define an option, simply create a new key-value pair in the options object. T
 }
 ```
 
-#### Actions
+### Actions
 
 Actions are written in a simple, human-readable format. They are separated by semicolons and are in the form of `action, argument`. The engine will read the actions and perform them in the order they are written.
 
@@ -82,7 +82,7 @@ The following actions are currently supported:
 - `goto, pagename`: Jumps to the specified page.
 - `end`: Ends the story.
 
-### Variables
+## Variables
 
 To use variables in the story, simply use the `{{KEY}}` syntax. The engine will replace the variable with the value stored in the story's state.
 
