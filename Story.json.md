@@ -1,4 +1,4 @@
-The file is a JSON object that contains the story's structure. The engine will read the file and display the story to the user.
+The file is a JSON object that contains the story's structure. The engine reads the file and displays the story to the user.
 
 ### Metadata Object
 
