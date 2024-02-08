@@ -40,7 +40,7 @@ The story object the meat of the story.json file. It contains every page and eve
 
 ### Pages
 
-To define a page, simply create a new key-value pair in the story object. The key is the name of the page, and the value is an object that contains the page's heading, text, and options.
+To define a page, create a new key-value pair in the story object. The key is the name of the page, and the value is an object that contains the page's heading, text, and options.
 
 ```json
 {
@@ -58,7 +58,7 @@ To define a page, simply create a new key-value pair in the story object. The ke
 
 ### Options
 
-To define an option, simply create a new key-value pair in the options object. The key is the name of the option, and the value is an object that contains the option's text and action.
+To define an option, create a new key-value pair in the options object. The key is the name of the option, and the value is an object that contains the option's text and action.
 
 ```json
 {
@@ -82,7 +82,7 @@ To define an option, simply create a new key-value pair in the options object. T
 ```
 
 #### Requirements
-To define requirements for an option, simply add a `requirements` object to the option. The `requirements` object contains key-value pairs where the key is the name of the variable and the value is an array of possible values. If the user's state does not match the requirements, the option will not be displayed. Multiple keys for different requirements are combined with an AND operator, whereas multiple values for a single requirement are combined with an OR operator.
+To define requirements for an option, add a `requirements` object to the option. The `requirements` object contains key-value pairs where the key is the name of the variable and the value is an array of possible values. If the user's state does not match the requirements, the option will not be displayed. Multiple keys for different requirements are combined with an AND operator, whereas multiple values for a single requirement are combined with an OR operator.
 
 ```json
 {
@@ -106,7 +106,7 @@ The following actions are currently supported:
 
 ## Variables
 
-To use variables in the story, simply use the `{{KEY}}` syntax. The engine will replace the variable with the value stored in the story's state.
+To use variables in the story, use the `{{KEY}}` syntax. The engine will replace the variable with the value stored in the story's state.
 
 ```json
 {
