@@ -1,8 +1,8 @@
-The file is a JSON object that contains the story's structure. The engine reads the file and displays the story to the user.
+The `story.json` file is a JSON object containing the whole story structure. The engine reads the file and uses its PHP-based renderer to make the site on a server. This documentation page will detail how to define pages, options, actions, metadata, and more. The examples shown might not be the best for understanding without context, so you might want to look at the `story.json` file in the repository.
 
 ## Metadata Object
 
-The metadata object contains axillary information about the story. This can include, but is not limited to, the title, author, and version of the story. It is currently not used by the engine directly, but it is recommended to include it for future compatibility.
+The metadata object contains auxiliary information about the story. This can include the title, author, and story version. It's currently not used by the engine directly, but should be included for future compatibility.
 
 ```json
 {
@@ -16,7 +16,7 @@ The metadata object contains axillary information about the story. This can incl
 
 ## Story Object
 
-The story object the meat of the story.json file. It contains every page and every option that the user could take along their journey. This README will go over how to define pages, options, and actions; but **_it may be easier to understand by looking the the `story.json` file in the repository._**
+The main component of the story.json file is the story object. It contains every page, option, and variable used by the engine. 
 
 ```json
 {
