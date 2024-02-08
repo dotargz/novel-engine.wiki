@@ -74,7 +74,7 @@ To define an option, simply create a new key-value pair in the options object. T
 
 ### Actions
 
-Actions are written in a simple, human-readable format. They are separated by semicolons and are in the form of `action, argument`. The engine will read the actions and perform them in the order they are written.
+Actions are written in a simple, human-readable format. They are separated by semicolons and are in the form of `action: argument`. The engine will read the actions and perform them in the order they are written.
 
 The following actions are currently supported:
 
