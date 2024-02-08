@@ -27,7 +27,7 @@ The story object the meat of the story.json file. It contains every page and eve
             "options": {
                 "optionname": {
                     "text": "Text that will be displayed",
-                    "action": "set-KEY, VALUE; goto, pagename1"
+                    "action": ["set-KEY: VALUE", "goto: pagename1"]
                 }
             }
         }
@@ -62,11 +62,11 @@ To define an option, simply create a new key-value pair in the options object. T
 	"options": {
 		"optionname": {
 			"text": "Text that will be displayed",
-			"action": "set-KEY, VALUE; goto, pagename1"
+			"action": ["set-KEY: VALUE", "goto: pagename1"]
 		},
 		"optionname2": {
 			"text": "Text that will be displayed",
-			"action": "set-KEY, VALUE; goto, pagename2"
+			"action": ["set-KEY: VALUE", "goto: pagename2"]
 		}
 	}
 }
@@ -78,8 +78,8 @@ Actions are written in a simple, human-readable format. They are separated by se
 
 The following actions are currently supported:
 
-- `set-KEY, VALUE`: Sets a key-value pair in the story's state. This can be used to store the user's progress or to change the story's behavior.
-- `goto, pagename`: Jumps to the specified page.
+- `set-KEY: VALUE`: Sets a key-value pair in the story's state. This can be used to store the user's progress or to change the story's behavior.
+- `goto: pagename`: Jumps to the specified page.
 - `end`: Ends the story.
 
 ## Variables
@@ -95,7 +95,7 @@ To use variables in the story, simply use the `{{KEY}}` syntax. The engine will 
 			"options": {
 				"human": {
 					"text": "Human",
-					"action": "set-race, human; goto, next1"
+					"action": ["set-race: human","goto: next1"]
 				}
 			}
 		},
@@ -105,7 +105,7 @@ To use variables in the story, simply use the `{{KEY}}` syntax. The engine will 
 			"options": {
 				"next": {
 					"text": "end the story",
-					"action": "end"
+					"action": ["end"]
 				}
 			}
 		}
