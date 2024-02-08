@@ -16,22 +16,25 @@ The metadata object contains axillary information about the story. This can incl
 
 ## Story Object
 
-The story object the meat of the story.json file. It contains every page and every option that the user could take along their journey. This README will go over how to define pages, options, and actions; but ***it may be easier to understand by looking the the `story.json` file in the repository.***
+The story object the meat of the story.json file. It contains every page and every option that the user could take along their journey. This README will go over how to define pages, options, and actions; but **_it may be easier to understand by looking the the `story.json` file in the repository._**
 
 ```json
 {
-    "story": {
-        "pagename": {
-            "heading": "Page Heading",
-            "text": "Page Text",
-            "options": {
-                "optionname": {
-                    "text": "Text that will be displayed",
-                    "action": ["set-KEY: VALUE", "goto: pagename1"]
-                }
-            }
-        }
-    }
+	"story": {
+		"pagename": {
+			"heading": "Page Heading",
+			"text": "Page Text",
+			"options": {
+				"optionname": {
+					"text": "Text that will be displayed",
+					"action": ["set-KEY: VALUE", "goto: pagename1"],
+					"requirements": {
+						"KEY": ["VALUE", "VALUE"]
+					}
+				}
+			}
+		}
+	}
 }
 ```
 
@@ -62,15 +65,34 @@ To define an option, simply create a new key-value pair in the options object. T
 	"options": {
 		"optionname": {
 			"text": "Text that will be displayed",
-			"action": ["set-KEY: VALUE", "goto: pagename1"]
+			"action": ["set-KEY: VALUE", "goto: pagename1"],
+			"requirements": {
+				"KEY": ["VALUE", "VALUE"]
+			}
 		},
 		"optionname2": {
 			"text": "Text that will be displayed",
-			"action": ["set-KEY: VALUE", "goto: pagename2"]
+			"action": ["set-KEY: VALUE", "goto: pagename2"],
+			"requirements": {
+				"KEY": ["VALUE", "VALUE"]
+			}
 		}
 	}
 }
 ```
+
+#### Requirements
+To define requirements for an option, simply add a `requirements` object to the option. The `requirements` object contains key-value pairs where the key is the name of the variable and the value is an array of possible values. If the user's state does not match the requirements, the option will not be displayed. Multiple keys for different requirements are combined with an AND operator, whereas multiple values for a single requirement are combined with an OR operator.
+
+```json
+{
+	"requirements": {
+		"KEY": ["VALUE", "VALUE2"],
+		"KEY2": ["VALUE", "VALUE2"]
+	}
+}
+```
+In the above example, we can simplify the requirements to `KEY == VALUE || KEY == VALUE2` and `KEY2 == VALUE || KEY2 == VALUE2`.
 
 ### Actions
 
@@ -95,7 +117,7 @@ To use variables in the story, simply use the `{{KEY}}` syntax. The engine will 
 			"options": {
 				"human": {
 					"text": "Human",
-					"action": ["set-race: human","goto: next1"]
+					"action": ["set-race: human", "goto: next1"]
 				}
 			}
 		},
