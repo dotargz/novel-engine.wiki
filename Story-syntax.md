@@ -1,4 +1,4 @@
-The `story.json` file is a JSON object containing the whole story structure. The engine reads the file and uses its PHP-based renderer to make the site on a server. This documentation page will detail how to define pages, options, actions, metadata, and more. The examples shown might not be the best for understanding without context, so you might want to look at the `story.json` file in the repository.
+The `story.json` file is a JSON object containing the whole story structure. The engine reads the file and renders the site on a PHP server. This documentation page will detail how to define pages, options, actions, metadata, and more. The examples shown might not be the best for understanding without context, so you might want to look at the `story.json` file in the repository.
 
 ## Metadata Object
 
